@@ -1,0 +1,13 @@
+#include <stdio.h>
+int main() {
+    int answer;
+    printf("What is 2 + 2?\n");
+    scanf("%d", &answer);
+
+    if(answer == 4)
+        printf("Correct");
+    else
+        printf("Wrong");
+
+    return 0;
+}
